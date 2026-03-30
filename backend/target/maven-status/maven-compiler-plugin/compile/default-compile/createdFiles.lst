@@ -1,0 +1,10 @@
+com\app\entity\Appointment.class
+com\app\controller\UserController.class
+com\app\controller\AppointmentController.class
+com\app\HospitalApplication.class
+com\app\entity\User.class
+com\app\repository\AppointmentRepository.class
+com\app\entity\Doctor.class
+com\app\controller\DoctorController.class
+com\app\repository\DoctorRepository.class
+com\app\repository\UserRepository.class
