@@ -29,3 +29,5 @@ dist/
 .env
 .idea/
 .vscode/
+backend/.env
+docker-compose.yml
